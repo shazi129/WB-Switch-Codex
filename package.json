@@ -1,0 +1,26 @@
+{
+  "name": "wb-switch-codex",
+  "displayName": "WB-Switch-Codex",
+  "description": "在空白 VS Code 宿主内用隔离的 Codex app-server 连接 WorkBuddy Code。",
+  "publisher": "local",
+  "version": "0.1.0",
+  "private": true,
+  "engines": { "vscode": "^1.90.0", "node": ">=18.16" },
+  "extensionKind": ["ui"],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "wbSwitchCodex.inspect", "title": "WB-Switch-Codex: Inspect" },
+      { "command": "wbSwitchCodex.test", "title": "WB-Switch-Codex: Run synthetic test" },
+      { "command": "wbSwitchCodex.start", "title": "WB-Switch-Codex: 启动隔离对话" },
+      { "command": "wbSwitchCodex.add", "title": "WB-Switch-Codex: 验证 JSON 加法适配" },
+      { "command": "wbSwitchCodex.stop", "title": "WB-Switch-Codex: 停止" }
+    ]
+  },
+  "scripts": {
+    "test": "node doc/probe/offline-test.cjs && node --test test",
+    "build:exe": "powershell.exe -NoProfile -File scripts/build-exe.ps1",
+    "smoke": "node scripts/smoke.js",
+    "dev": "code --new-window --extensionDevelopmentPath=."
+  }
+}

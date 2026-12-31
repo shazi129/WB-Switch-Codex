@@ -1,0 +1,98 @@
+{
+  "observed": "2026-12-31 18:05 local",
+  "source": "VS Code WorkBuddy Code 5.1.46889733 登录后内置模型选择器",
+  "auto_available": true,
+  "models": [
+    {
+      "name": "Hy4.1 flash",
+      "rate": "0.00x",
+      "tag": "限免",
+      "verified_request_id": null
+    },
+    {
+      "name": "Deepseek-V4.1-Flash",
+      "rate": "0.00x",
+      "tag": "限免",
+      "verified_request_id": "deepseek-v4.1-flash"
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "rate": "0.00x",
+      "tag": "限免",
+      "verified_request_id": null
+    },
+    {
+      "name": "Hy4",
+      "rate": "0.29x",
+      "tag": "上新",
+      "verified_request_id": null
+    },
+    {
+      "name": "Step-5",
+      "rate": "0.33x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "Kimi-K3.2-Flash",
+      "rate": "0.10x",
+      "tag": "",
+      "verified_request_id": "kimi-k3.2-flash"
+    },
+    {
+      "name": "Deepseek-V4-Pro",
+      "rate": "0.51x",
+      "tag": "错峰优惠",
+      "verified_request_id": null
+    },
+    {
+      "name": "MiniMax-M4",
+      "rate": "0.35x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "MiniMax-M4-Highspeed",
+      "rate": "0.70x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "GLM-5.4",
+      "rate": "0.69x",
+      "tag": "订阅优先",
+      "verified_request_id": null
+    },
+    {
+      "name": "GLM-5.3",
+      "rate": "0.69x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "Kimi-K3.1-Pro",
+      "rate": "0.97x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "Kimi-K3",
+      "rate": "1.62x",
+      "tag": "",
+      "verified_request_id": null
+    },
+    {
+      "name": "Kimi-K2.8-Preview",
+      "rate": "0.77x",
+      "tag": "订阅优先",
+      "verified_request_id": null
+    },
+    {
+      "name": "Xiaomi MiMo-V2.6-Pro",
+      "rate": "0.13x",
+      "tag": "",
+      "verified_request_id": null
+    }
+  ],
+  "notes": "倍率为界面快照，非结算记录。verified_request_id 仅记录实际请求成功的模型 ID，其余未实测。"
+}

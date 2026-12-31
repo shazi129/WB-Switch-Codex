@@ -1,0 +1,12 @@
+{
+  "name":"wb-switch-codex-probe",
+  "displayName":"WB-Switch-Codex Probe",
+  "publisher":"local-probe",
+  "version":"0.1.0",
+  "engines":{"vscode":"^1.90.0"},
+  "main":"./index.js",
+  "contributes":{"commands":[
+    {"command":"wbSwitchCodex.inspect","title":"WB-Switch-Codex: Inspect"},
+    {"command":"wbSwitchCodex.test","title":"WB-Switch-Codex: Run synthetic test"}
+  ]}
+}
